@@ -181,15 +181,16 @@ order), followed by method-specific columns.
 [`pip_table()`](https://mljaniczek.github.io/ggmtools/reference/pip_table.md)
 adds `group` and `pip`. Differential-edge tables
 ([`diff_edge_table()`](https://mljaniczek.github.io/ggmtools/reference/diff_edge_table.md),
-`spikeyglass::diff_edges()`) add `est_g1`, `est_g2`, `diff` and
-inference columns, using `lower`/`upper` for intervals.
+[`spikeyglass::diff_edges()`](https://mljaniczek.github.io/spikeyglass/reference/diff_edges.html))
+add `est_g1`, `est_g2`, `diff` and inference columns, using
+`lower`/`upper` for intervals.
 
 ## References
 
 - Busatto, C. & Stingo, F.C. (2025). Inference of multiple
   high-dimensional networks with the Graphical Horseshoe prior. *Journal
   of Computational and Graphical Statistics*.
-  [doi:10.1080/10618600.2024.2435480](https://doi.org/10.1080/10618600.2024.2435480)
+  <doi:10.1080/10618600.2024.2435480>
 - Danaher, P., Wang, P. & Witten, D.M. (2014). The joint graphical lasso
   for inverse covariance estimation across multiple classes. *Journal of
   the Royal Statistical Society: Series B*, 76(2), 373-397.

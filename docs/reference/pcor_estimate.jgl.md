@@ -6,7 +6,9 @@ method for fits from
 Danaher, Wang & Witten 2014): converts each group's estimated precision
 matrix with
 [`precision_to_pcor()`](https://mljaniczek.github.io/ggmtools/reference/precision_to_pcor.md).
-It only reads `fit$theta`, so ggmtools does not depend on JGL.
+It only reads `fit$theta`, so ggmtools does not depend on JGL. (JGL was
+archived on CRAN in July 2025; it can be installed from the CRAN archive
+or with `remotes::install_github("cran/JGL")`.)
 
 ## Usage
 
@@ -78,10 +80,4 @@ pcor_estimate(fit, varnames = c("a", "b", "c"), groupnames = c("A", "B"))
 #> b 0.25 1.00 0
 #> c 0.00 0.00 1
 #> 
-
-if (FALSE) { # \dontrun{
-fit <- JGL::JGL(brca_pi3k, penalty = "fused", lambda1 = 0.1,
-                lambda2 = 0.01, return.whole.theta = TRUE)
-pcor_estimate(fit, groupnames = names(brca_pi3k))
-} # }
 ```
